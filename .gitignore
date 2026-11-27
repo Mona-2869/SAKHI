@@ -1,0 +1,17 @@
+node_modules
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+.output/
+dist/
+build/
+
+# Local Wrangler files
+.wrangler/
+
+# Local diagnostic files
+sakhi-errors.txt
+shg-inspection.sql
